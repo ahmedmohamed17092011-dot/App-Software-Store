@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahmed Mohamed</title>
+  <link rel="shortcut icon" href="Ahmed.jpeg" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <!-- قسم الواجهة الترحيبية -->
+      <div id="img">
+         <img src="Ahmed.jpeg" alt="Ahmed Mohamed" class="profile-img">
+         <h1 id="h1">Ahmed Mohamed</h1>
+      </div>
+
+    <!-- متجر التطبيقات -->
+    <header>
+        <h1>متجر التطبيقات والألعاب</h1>
+        <p>اضغط على تحميل لتجربة الحركة الذكية</p>
+    </header>
+
+    <div class="apps-container">
+
+        <!-- التطبيق الأول -->
+        <div class="app-card">
+            <img src="صحتنا بذكاء.png" alt="أيقونة تطبيق صحتنا بذكاء" class="app-icon">
+            <h3 class="app-title" title="تطبيق صحتنا بذكاء">تطبيق صحتنا بذكاء</h3>
+            <p class="app-desc">تطبيق متطور لإجراء النظام الصحي وتنظيم الوجبات والمتابعة الطبية اليومية.</p>
+            
+            <p class="platform-label">نسخة الأندرويد:</p>
+            <div class="container">
+              <label class="label">
+                <input type="checkbox" class="input" onchange="startDownload(this, 'Apk/%D8%B5%D8%AD%D8%AA%D9%86%D8%A7%20%D8%A8%D8%B0%D9%83%D8%A7%D8%A1.apk')" />
+                <span class="circle">
+                  <svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19V5m0 14-4-4m4 4 4-4"></path>
+                  </svg>
+                  <div class="square"></div>
+                </span>
+                <p class="title">تحميل APK</p>
+                <p class="title" style="color: rgb(35, 174, 35);">تم التحميل ✓</p>
+              </label>
+            </div>
+        </div>
+
+        <!-- التطبيق الثاني -->
+        <div class="app-card">
+            <img src="الزراعة الذكية.png" alt="أيقونة تطبيق الزراعة الذكية" class="app-icon">
+            <h3 class="app-title" title="تطبيق الزراعة الذكية">تطبيق الزراعة الذكية</h3>
+            <p class="app-desc">مراقبة وإدارة محاصيلك الزراعية، وتحليل التربة ونظام الري بذكاء اصطناعي.</p>
+            
+            <p class="platform-label">نسخة الأندرويد:</p>
+            <div class="container">
+              <label class="label">
+                <input type="checkbox" class="input" onchange="startDownload(this, 'Apk/%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D8%A9%20%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9.apk')" />
+                <span class="circle">
+                  <svg class="icon" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                    <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 19V5m0 14-4-4m4 4 4-4"></path>
+                  </svg>
+                  <div class="square"></div>
+                </span>
+                <p class="title">تحميل APK</p>
+                <p class="title" style="color: rgb(35, 174, 35);">تم التحميل ✓</p>
+              </label>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- زر واتساب عائم وثابت أسفل يمين الشاشة للتواصل العام بخصوص أي مشكلة -->
+    <a href="https://wa.me/201208144800?text=مرحباً، أحتاج إلى مساعدة بخصوص متجر التطبيقات" target="_blank" class="floating-whatsapp" title="تواصل معنا عبر واتساب">
+        💬 تواصل معنا
+    </a>
+    <script src="main.js"></script>
+</body>
+</html>
